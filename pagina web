@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tienda de Consolas</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background-color:#f4f4f4;
+}
+
+header{
+background-color:#22c55e;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+section{
+padding:30px;
+}
+
+#inicio{
+background-color:white;
+text-align:center;
+}
+
+#servicios{
+background-color:#e2e8f0;
+}
+
+#contacto{
+background-color:white;
+}
+
+article{
+background-color:white;
+padding:15px;
+margin:15px;
+border-radius:8px;
+box-shadow:0px 0px 5px gray;
+}
+
+img{
+width:200px;
+border-radius:10px;
+}
+
+footer{
+background-color:#111;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Chistris accesorios</h1>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+</header>
+
+
+<section id="inicio">
+
+<h2>Bienvenidos</h2>
+
+<p>
+Bienvenido a nuestra tienda donde podrás encontrar
+las mejores consolas y accesorios para videojuegos.
+</p>
+
+<img src="Carpeta sin título/images.jpeg" alt="consola">
+
+</section>
+
+
+<section id="servicios">
+
+<h2>Nuestros servicios</h2>
+
+<article>
+
+<h3>Venta de consolas</h3>
+
+<img src="Carpeta sin título/1366_2000.jpeg" alt="consola">
+
+<p>
+Vendemos diferentes consolas como PlayStation, Xbox y Nintendo.
+</p>
+
+</article>
+
+
+<article>
+
+<h3>Accesorios</h3>
+
+<img src="Carpeta sin título/3231367.jpg" alt="accesorios">
+
+<p>
+También ofrecemos controles, audífonos y otros accesorios.
+</p>
+
+</article>
+
+
+<article>
+
+<h3>Reparación</h3>
+
+<img src="Carpeta sin título/images (1).jpeg" alt="reparacion">
+
+<p>
+Reparamos consolas en caso de fallas o problemas técnicos.
+</p>
+
+</article>
+
+</section>
+
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p>Christian Torres</p>
+<p>Email: chistrisaccesorios@gmail.com</p>
+<p>Teléfono:324 1637676</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Mi tienda de consolas</p>
+
+</footer>
+
+</body>
+
+</html>
